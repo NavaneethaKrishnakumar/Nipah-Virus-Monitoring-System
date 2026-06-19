@@ -43,6 +43,5 @@ Recovery and death rates
 
 
 
-)
 
 because it directly identifies the best-performing crops based on productivity.
